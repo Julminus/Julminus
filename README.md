@@ -1,53 +1,33 @@
-# Hi, I'm Ahmad (Ijul)
+# Ahmad Dzulfikar (Ijul)
 
-I'm an AI evaluator and data engineering student from Yogyakarta, Indonesia. I test whether AI models follow instructions and reason well, and I write up where they fail so they can be improved.
+I evaluate AI models and build the tooling to do it. I have 17 months of contract evaluation work on multimodal and language models, in English and Bahasa Indonesia, and I build data pipelines (AWS Certified Data Engineer – Associate).
 
-Right now I'm in my final year of a Bachelor of Information Systems at Telkom University (graduating 2027), and I'm an **AWS Certified Data Engineer – Associate**.
-
-## What I work on
-
-- **AI and model evaluation.** At Abaka AI and Invisible Technologies I evaluated multimodal AI on tasks like image editing, text generation and research synthesis. I checked instruction-following, reasoning quality and failure modes, and tested edge cases and ambiguous prompts.
-- **Data engineering.** I use SQL, Python and AWS to ingest, store and process data, and I build dashboards with BigQuery and Looker Studio.
-- **Backend development.** I've built academic apps with FastAPI and Ariadne GraphQL, Laravel and MySQL, plus some Google Apps Script automation.
-
-## Tech I use
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white)
-![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=for-the-badge&logo=google&logoColor=white)
+I'm based in Yogyakarta, Indonesia (UTC+7), in the final year of an Information Systems degree at Telkom University (graduating 2027), and open to remote contract work in LLM evaluation and data engineering.
 
 ## Projects
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| Mental Health Indicator Classification | Undergraduate research using a Decision Tree to flag possible depression indicators from questionnaire data. It's meant as decision support, not a clinical diagnosis. | Python, Decision Tree |
-| Data Analytics Dashboard | Coursework dashboards that organise data for analysis and reporting. | BigQuery, Looker Studio |
-| API and software projects | Academic apps with GraphQL and REST backends on a relational database. | FastAPI, Ariadne GraphQL, Laravel, MySQL |
+| Project | What it does | One measured result | Demo |
+| --- | --- | --- | --- |
+| [llm-evalkit](https://github.com/Julminus/llm-evalkit) | Bilingual (English and Indonesian) LLM evaluation harness: deterministic checks, an LLM judge that tags failure modes, and tools that measure how reliable that judge is. | On a 40-case benchmark, one local model's judged reasoning quality fell from 4.00 in English to 3.23 in Indonesian. | [julminus.dev/llm-evalkit](https://julminus.dev/llm-evalkit/) |
+| [quake-lake](https://github.com/Julminus/quake-lake) | Data lake for Indonesian earthquakes from USGS and BMKG feeds: Airflow, dbt and DuckDB, Parquet on S3/MinIO. | A daily Airflow run over the whole history (26,782 events) takes 11.9 s, and the gold tables it builds match a local rebuild row for row. | [julminus.dev/quake-lake](https://julminus.dev/quake-lake/) |
+| [Capstone-Ophiucus](https://github.com/Julminus/Capstone-Ophiucus) | Team capstone for a coffee business: a React catalogue that hands orders to a WhatsApp bot and logs them in Google Sheets with a sales dashboard. | | |
 
 ## Experience
 
 | Role | Where | When |
 | --- | --- | --- |
-| AI Evaluation Specialist (Human Intent & Capability Analysis) | Abaka AI | Nov 2025 to Oct 2026 |
-| Advanced AI Data & Language Modeler | Invisible Technologies | Jun 2025 to Oct 2026 |
-| Esports Caster & Analyst | Dunia Games | Mar 2024 to Nov 2024 |
-| Esports Caster | Diffarenz | Jan 2024 to Apr 2024 |
+| AI Evaluation Specialist (Human Intent & Capability Analysis) | Abaka AI (contract, remote) | Nov 2025 to Oct 2026 |
+| Advanced AI Data & Language Modeler | Invisible Technologies (contract, remote) | Jun 2025 to Oct 2026 |
+| Esports Caster & Analyst | Dunia Games, Diffarenz | Jan 2024 to Nov 2024 |
+
+In both evaluation roles I judged model outputs for instruction-following, reasoning quality and failure modes, tested edge cases and ambiguous prompts, and wrote up where the models failed.
 
 ## Outside of code
 
-I've cast League of Legends and Teamfight Tactics tournaments, including a national LoL tournament, and I was an MC and event committee member for Nippon Bunka-Bu, Telkom University's Japanese culture club. Explaining a draft pick to a live audience turned out to be good practice for explaining a model failure.
+I've cast League of Legends and Teamfight Tactics tournaments, including a national LoL tournament. Explaining a draft pick to a live audience turned out to be good practice for explaining a model failure.
 
-## Get in touch
+## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ahmad-dzulfikar-24b4b2225)
-[![Email](https://img.shields.io/badge/Email-dzulfikar0083%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dzulfikar0083@gmail.com)
-
-I'm open to roles and projects in AI evaluation, data engineering and information systems.
+- Site: [julminus.dev](https://julminus.dev)
+- LinkedIn: [linkedin.com/in/ahmad-dzulfikar-24b4b2225](https://www.linkedin.com/in/ahmad-dzulfikar-24b4b2225)
+- Email: [dzulfikar0083@gmail.com](mailto:dzulfikar0083@gmail.com)
